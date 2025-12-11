@@ -35,6 +35,8 @@ h3{
 img{
     width: 469px;
     height: 332px;
+    margin: auto;
+    display: block;
 }
 h1{
     font-size: 50px;
