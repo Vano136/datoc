@@ -1,0 +1,141 @@
+@font-face {
+    font-family: "roboto";
+    src: url(RobotoCondensed-Italic-VariableFont_wght.ttf);
+}
+body{
+    font-family: "roboto";
+    background-color: rgb(19, 19, 19);
+    display: flex;
+    flex-direction: column; 
+}
+nav{
+    background-color: rgb(43, 43, 43);
+    width: 100%;
+    height: 100px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 50px;
+}
+a {
+    color: white;
+    font-size: 30px;
+    cursor: pointer;
+    transition-duration: 1s;
+    text-decoration: none;
+}
+a:hover{
+    color: rgb(31, 31, 31);
+    transition-duration: 1s;
+}
+.container{
+    width: 100%;
+    height: 100%;
+}
+h3{
+    color: white;
+    font-style: bold;
+    font-size: 50px;
+    text-align: center;
+}
+.s{
+    margin-top: 25px;
+    margin-left: 75px;
+    text-align: center;
+}
+.s img {
+    width: 200px;
+    height: 200px;
+}
+.s h4 {
+    color: white;
+    font-size: 35px;
+    margin: 15px 0 10px 0;
+}
+.s span {
+    color: white;
+    font-size: 16px;
+    display: block;
+}
+footer{
+    margin-top: auto;
+}
+.footer{
+    background-color: rgb(43, 43, 43);
+    color: white;
+    display: flex;
+    align-items: center;
+    padding: 20px;
+}
+.h{
+    color: white;
+}
+span{
+    color: white;
+}
+.row {
+    display: flex;
+    justify-content: center;
+    gap: 80px;
+    margin-top: 40px;
+}
+@media (max-width: 768px) {
+
+    nav {
+        flex-wrap: wrap;
+        height: auto;
+        padding: 20px 0;
+        gap: 20px;
+    }
+
+    a {
+        font-size: 22px;
+    }
+
+    h3 {
+        font-size: 35px;
+        text-align: center;
+        margin-left: 0;
+    }
+
+    .container {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    img {
+        width: 150px;
+        height: 150px;
+        margin: 10px;
+    }
+
+    .s1,
+    .s2,
+    .s3 {
+        margin-left: 0;
+        text-align: center;
+    }
+
+    footer {
+        text-align: center;
+    }
+    .row {
+        flex-direction: column;
+        align-items: center;
+        gap: 40px;
+    }
+
+    .s img {
+        width: 150px;
+        height: 150px;
+    }
+
+    .s h4 {
+        font-size: 28px;
+    }
+
+    .s span {
+        font-size: 14px;
+    }
+}

@@ -1,0 +1,69 @@
+@font-face {
+    font-family: "roboto";
+    src: url(RobotoCondensed-Italic-VariableFont_wght.ttf);
+}
+body{
+    font-family: "roboto";
+    justify-content: center;
+    align-items: center;
+}
+nav{
+    background-color: rgb(43, 43, 43);
+    width: 100%;
+    height: 100px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 50px;
+}
+a {
+    color: white;
+    font-size: 30px;
+    cursor: pointer;
+    transition-duration: 1s;
+    text-decoration: none;
+}
+a:hover{
+    color: rgb(31, 31, 31);
+    transition-duration: 1s;
+}
+.car{
+    width: 100%;
+    height: 100%;
+}
+div{
+    background-color: rgb(43, 43, 43);
+    padding: 20px;
+    display: flex;
+    align-items: center;
+}
+span{
+    color: white;
+}
+@media (max-width: 768px) {
+
+    nav {
+        flex-wrap: wrap;
+        height: auto;
+        padding: 20px 0;
+        gap: 20px;
+    }
+
+    a {
+        font-size: 22px;
+    }
+
+    .car {
+        width: 100%;
+        height: auto;
+    }
+
+    div {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    span {
+        font-size: 16px;
+    }
+}
